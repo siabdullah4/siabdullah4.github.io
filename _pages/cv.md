@@ -22,7 +22,21 @@ Education History
 * B.S. in Computer Science and Engineering, Rajshahi University of Engineering and Technology, Bangladesh
   * Mar. 2013 - Dec. 2017, GPA: 3.43/4.0
 
-
+Teaching Experience
+======
+* Assistant Professor — Florida Polytechnic University (Fall 2026 – Present)
+  * COP 2271 - Introduction to Computation and Programming
+  * COP 3710 - Database
+  * COP 1009 - Beauty and Joy of Computing
+  * CDA 2108 - Fundamentals of Computer Systems
+    
+* Graduate Teaching Assistant — University of Louisiana at Lafayette (Fall 2022 – Spring 2025)
+  * CSCE 513 - Principles of Computer Communication and Network (Fall 2024)
+  * CSCE 555 - Principles of Operating System Theory (Spring 2024)
+  * INFX 450 - Systems Admin and Maintenance (Fall 2023)
+  * Machine Learning Applications and Practices (Summer 2023)
+  * INFX 321 - Network Security (Spring 2023)
+  * INFX 322 - Cyber Security Planning and Management (Fall 2022, Fall 2023) 
 
 Industry Experience
 ======
@@ -42,18 +56,5 @@ Industry Experience
   * Performed operational and maintenance activities of fiber-optic networking
   * Configured different types of networking devices
 
-Teaching Experience
-======
-* Assistant Professor — Florida Polytechnic University (Fall 2026 – Present)
-  * COP 1009 - Beauty and Joy of Computing
-  * CDA 2108 - Fundamentals of Computer Systems
-    
-* Graduate Teaching Assistant — University of Louisiana at Lafayette (Fall 2022 – Spring 2025)
-  * CSCE 513 - Principles of Computer Communication and Network (Fall 2024)
-  * CSCE 555 - Principles of Operating System Theory (Spring 2024)
-  * INFX 450 - Systems Admin and Maintenance (Fall 2023)
-  * Machine Learning Applications and Practices (Summer 2023)
-  * INFX 321 - Network Security (Spring 2023)
-  * INFX 322 - Cyber Security Planning and Management (Fall 2022, Fall 2023) 
 
   
