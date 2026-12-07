@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Resume"
+title: "Teaching"
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -9,8 +9,6 @@ redirect_from:
 
 {% include base_path %}
 
-Teaching
-======
 * Assistant Professor — Florida Polytechnic University (Fall 2026 – Present)
   * COP 2271 - Introduction to Computation and Programming
   * COP 3710 - Database
