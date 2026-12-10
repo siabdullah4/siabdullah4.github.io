@@ -8,7 +8,6 @@ redirect_from:
 
 {% include base_path %}
 
-```html
 <h1>🏆 Honors and Awards</h1>
 
 <div style="
@@ -70,5 +69,5 @@ redirect_from:
 </ul>
 
 </div>
-```
+
 
