@@ -18,7 +18,6 @@ redirect_from:
   <!-- Conference Service -->
   <div style="
     background-color: #f0f4ff;
-    border-left: 4px solid #2563eb;
     border-radius: 8px;
     padding: 18px 22px;
   ">
@@ -41,7 +40,6 @@ redirect_from:
   <!-- Journal Service -->
   <div style="
     background-color: #f8f5ff;
-    border-left: 4px solid #7c3aed;
     border-radius: 8px;
     padding: 18px 22px;
   ">
