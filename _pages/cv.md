@@ -11,13 +11,12 @@ redirect_from:
 
 <div style="
   background-color: #f0f4ff;
-  border-left: 4px solid #2563eb;
   border-radius: 8px;
   padding: 20px 24px;
   margin: 20px 0;
 ">
 
-  <h3 style="margin-top: 0;">🏫 Florida Polytechnic University</h3>
+  <h3 style="margin-top: 0;">Florida Polytechnic University</h3>
 
   <p>
     <strong>Assistant Professor | Fall 2026 – Present</strong>
@@ -34,13 +33,12 @@ redirect_from:
 
 <div style="
   background-color: #f8f5ff;
-  border-left: 4px solid #7c3aed;
   border-radius: 8px;
   padding: 20px 24px;
   margin: 20px 0;
 ">
 
-  <h3 style="margin-top: 0;">🎓 University of Louisiana at Lafayette</h3>
+  <h3 style="margin-top: 0;">University of Louisiana at Lafayette</h3>
 
   <p>
     <strong>Graduate Teaching Assistant | Fall 2022 – Spring 2025</strong>
