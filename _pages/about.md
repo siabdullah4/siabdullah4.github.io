@@ -64,6 +64,33 @@ My primary research interest lies in Federated Learning, AI/ML Security and Priv
     <li><strong>10/2024:</strong> Presented our research group demo on <b>Federated Learning</b> at <b>Science Day 2024</b>.</li>
     <li><strong>08/2024:</strong> Received the <b>ULL SGA International Friendship Non-Endowed Scholarship</b>.</li>
     <li><strong>06/2024:</strong> Our paper was accepted to <b>ICPP 2024</b>.</li>
+    <li><strong>03/2025:</strong> Invited as a <b>Reviewer</b> of <b>IEEE Internet of Things Journal</b>.</li>
+<li><strong>03/2025:</strong> Invited as a <b>Reviewer</b> of <b>IEEE Transactions on Parallel and Distributed Systems</b>.</li>
+<li><strong>01/2025:</strong> Invited as a <b>Reviewer</b> of <b>IEEE Transactions on Networking</b>.</li>
+<li><strong>01/2025:</strong> Invited as a <b>Reviewer</b> of <b>IEEE Journal of Biomedical and Health Informatics</b>.</li>
+<li><strong>01/2025:</strong> Invited as a <b>Reviewer</b> of <b>IEEE Access</b>.</li>
+<li><strong>11/2024:</strong> Invited as a <b>Reviewer</b> of <b>ACM Transactions on Knowledge Discovery from Data</b>.</li>
+<li><strong>10/2024:</strong> Presented our research group demo on <b>Federated Learning</b> at <b>Science Day 2024</b>.</li>
+<li><strong>10/2024:</strong> Invited as a <b>Reviewer</b> of <b>AISTATS 2025</b>.</li>
+<li><strong>09/2024:</strong> Invited as a <b>Reviewer</b> of <b>Future Generation Computer Systems</b>.</li>
+<li><strong>08/2024:</strong> Invited as a <b>Reviewer</b> of <b>ICLR 2025</b>.</li>
+<li><strong>08/2024:</strong> Invited as a <b>Program Committee Member</b> of <b>AAAI 2025</b>.</li>
+<li><strong>08/2024:</strong> Invited as a <b>Reviewer</b> of <b>IEEE Open Journal of Vehicular Technology</b>.</li>
+<li><strong>07/2024:</strong> Invited as a <b>Reviewer</b> of <b>IEEE Transactions on Mobile Computing</b>.</li>
+<li><strong>05/2024:</strong> Invited as a <b>Reviewer</b> of <b>NeurIPS 2024</b>.</li>
+<li><strong>04/2024:</strong> Received an <b>NSF Student Travel Grant</b> to attend <b>IEEE IPDPS 2024</b>.</li>
+<li><strong>03/2024:</strong> Received a <b>Doctoral Research and Travel Grant</b> from ULL to attend <b>IEEE IPDPS 2024</b>.</li>
+<li><strong>02/2024:</strong> Received a <b>Travel Grant</b> from the <b>Bangladesh Sweden Trust Fund</b>.</li>
+<li><strong>01/2024:</strong> Our paper was accepted to <b>IEEE ICC 2024</b>.</li>
+<li><strong>12/2023:</strong> Our paper was accepted to <b>IEEE IPDPS 2024</b>.</li>
+<li><strong>10/2023:</strong> Invited as a <b>Reviewer</b> of <b>CVPR 2024</b>.</li>
+<li><strong>10/2023:</strong> Presented our research group demo on <b>Federated Learning</b> at <b>Science Day 2023</b>.</li>
+<li><strong>09/2023:</strong> Passed my <b>Ph.D. Comprehensive Exams</b> and officially became a <b>Ph.D. Candidate</b>.</li>
+<li><strong>07/2023:</strong> Conducted two lab sessions for the <b>2023 Summer Tutorial Program</b>: Hands-on Experience with Training and Using LLMs.</li>
+<li><strong>04/2023:</strong> Received the <b>Academic Excellence Award</b> from the <b>University of Louisiana at Lafayette</b>.</li>
+<li><strong>03/2023:</strong> My first research paper won <b>Second Place</b> in the STEM category at ULL's <b>Graduate Student Appreciation Week Research Showcase</b> (Paper Competition).</li>
+<li><strong>11/2022:</strong> Presented our research group demo on <b>Federated Learning</b> and <b>Flood Prediction</b> at <b>Science Day 2022</b>.</li>
+<li><strong>08/2022:</strong> Started my <b>Ph.D.</b> journey at the <b>University of Louisiana at Lafayette</b>.</li>
   </ul>
 </details>
 
