@@ -71,5 +71,4 @@ redirect_from:
 
 </div>
 ```
-* Secondary educational board scholarship
-* Primary educational board scholarship
+
