@@ -32,6 +32,7 @@ My primary research interest lies in Federated Learning, AI/ML Security and Priv
   </p>
 </div>
 
+```html
 <h2>What's New!</h2>
 
 <ul class="news-list">
@@ -40,24 +41,31 @@ My primary research interest lies in Federated Learning, AI/ML Security and Priv
   <li><strong>07/2026:</strong> Successfully defended my <b>Ph.D. dissertation</b> 🎓.</li>
   <li><strong>06/2026:</strong> Selected to participate in the <b>NSF-funded CyberStar Workshop</b>.</li>
   <li><strong>05/2026:</strong> Awarded a <b>Graduate Student Organization Travel Grant</b> to attend <b>IEEE IPDPS 2026</b>.</li>
-  <li><strong>03/2026:</strong> Invited as a <b>Reviewer</b> for <b>NeurIPS 2026</b>.</li>
-  <li><strong>03/2026:</strong> Invited as a <b>Reviewer</b> for <b>IEEE Transactions on Neural Networks and Learning Systems</b>.</li>
-  <li><strong>02/2026:</strong> Invited as a <b>Program Committee Member</b> of <b>IJCAI 2026</b>.</li>
-  <li><strong>12/2025:</strong> Our paper was accepted to <b>IEEE IPDPS 2026</b>.</li>
-  <li><strong>12/2025:</strong> Successfully passed my <b>Ph.D. Prospectus Exam</b>.</li>
-  <li><strong>09/2025:</strong> Invited as a <b>Reviewer</b> for <b>CVPR 2026</b>.</li>
-  <li><strong>08/2025:</strong> Invited as a <b>Reviewer</b> for <b>AISTATS 2026</b>.</li>
-  <li><strong>05/2025:</strong> Awarded an <b>M.S. in Computer Science</b> from the <b>University of Louisiana at Lafayette</b>.</li>
-  <li><strong>04/2025:</strong> Officially recognized as a <b>Ph.D. Candidate</b>.</li>
-  <li><strong>02/2025:</strong> Awarded the <b>Dissertation Completion Fellowship</b> from ULL for the 2025–2026 academic year.</li>
-  <li><strong>02/2025:</strong> Invited as a <b>Reviewer</b> for <b>ICCV 2025</b> and <b>NeurIPS 2025</b>.</li>
-  <li><strong>12/2024:</strong> Our paper was accepted to <b>IEEE IPDPS 2025</b>.</li>
-  <li><strong>12/2024:</strong> Invited as a <b>Reviewer</b> for <b>ICML 2025</b>.</li>
-  <li><strong>11/2024:</strong> Invited as a <b>Reviewer</b> for <b>CVPR 2025</b>.</li>
-  <li><strong>10/2024:</strong> Presented our research group demo on <b>Federated Learning</b> at <b>Science Day 2024</b>.</li>
-  <li><strong>08/2024:</strong> Received the <b>ULL SGA International Friendship Non-Endowed Scholarship</b>.</li>
-  <li><strong>06/2024:</strong> Our paper was accepted to <b>ICPP 2024</b>.</li>
 </ul>
+
+<details class="news-more">
+  <summary>See more</summary>
+
+  <ul class="news-list">
+    <li><strong>03/2026:</strong> Invited as a <b>Reviewer</b> for <b>NeurIPS 2026</b>.</li>
+    <li><strong>03/2026:</strong> Invited as a <b>Reviewer</b> for <b>IEEE Transactions on Neural Networks and Learning Systems</b>.</li>
+    <li><strong>02/2026:</strong> Invited as a <b>Program Committee Member</b> of <b>IJCAI 2026</b>.</li>
+    <li><strong>12/2025:</strong> Our paper was accepted to <b>IEEE IPDPS 2026</b>.</li>
+    <li><strong>12/2025:</strong> Successfully passed my <b>Ph.D. Prospectus Exam</b>.</li>
+    <li><strong>09/2025:</strong> Invited as a <b>Reviewer</b> for <b>CVPR 2026</b>.</li>
+    <li><strong>08/2025:</strong> Invited as a <b>Reviewer</b> for <b>AISTATS 2026</b>.</li>
+    <li><strong>05/2025:</strong> Awarded an <b>M.S. in Computer Science</b> from the <b>University of Louisiana at Lafayette</b>.</li>
+    <li><strong>04/2025:</strong> Officially recognized as a <b>Ph.D. Candidate</b>.</li>
+    <li><strong>02/2025:</strong> Awarded the <b>Dissertation Completion Fellowship</b> from ULL for the 2025–2026 academic year.</li>
+    <li><strong>02/2025:</strong> Invited as a <b>Reviewer</b> for <b>ICCV 2025</b> and <b>NeurIPS 2025</b>.</li>
+    <li><strong>12/2024:</strong> Our paper was accepted to <b>IEEE IPDPS 2025</b>.</li>
+    <li><strong>12/2024:</strong> Invited as a <b>Reviewer</b> for <b>ICML 2025</b>.</li>
+    <li><strong>11/2024:</strong> Invited as a <b>Reviewer</b> for <b>CVPR 2025</b>.</li>
+    <li><strong>10/2024:</strong> Presented our research group demo on <b>Federated Learning</b> at <b>Science Day 2024</b>.</li>
+    <li><strong>08/2024:</strong> Received the <b>ULL SGA International Friendship Non-Endowed Scholarship</b>.</li>
+    <li><strong>06/2024:</strong> Our paper was accepted to <b>ICPP 2024</b>.</li>
+  </ul>
+</details>
 
 <style>
 .news-list {
@@ -72,7 +80,30 @@ My primary research interest lies in Federated Learning, AI/ML Security and Priv
 .news-list li::marker {
   color: #2563eb;
 }
+
+.news-more {
+  margin-top: 8px;
+}
+
+.news-more summary {
+  display: inline-block;
+  cursor: pointer;
+  color: #2563eb;
+  font-weight: 600;
+  padding: 6px 12px;
+  border: 1px solid #2563eb;
+  border-radius: 6px;
+}
+
+.news-more summary:hover {
+  background-color: #f0f4ff;
+}
+
+.news-more[open] summary {
+  margin-bottom: 12px;
+}
 </style>
+```
 
 <h2>Contact</h2>
 
