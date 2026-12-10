@@ -32,7 +32,7 @@ My primary research interest lies in Federated Learning, AI/ML Security and Priv
   </p>
 </div>
 
-```html
+
 <h2>What's New!</h2>
 
 <ul class="news-list">
@@ -103,7 +103,7 @@ My primary research interest lies in Federated Learning, AI/ML Security and Priv
   margin-bottom: 12px;
 }
 </style>
-```
+
 
 <h2>Contact</h2>
 
