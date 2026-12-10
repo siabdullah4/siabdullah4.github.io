@@ -32,34 +32,71 @@ My primary research interest lies in Federated Learning, AI/ML Security and Priv
   </p>
 </div>
 
-What's New!
-======
-* 11/2026: Invited as **Program Committee** member of **IJCAI 2027**.
-* 07/2026: Accepted an **Assistant Professor** position at **Florida Polytechnic University**, starting Fall 2026.
-* 07/2026: Successfully defended my **Ph.D. dissertation** 🎓. Officially Dr. Islam!
-* 06/2026: Selected as a participant for the **NSF-funded CyberStar Workshop** (June 22–24, 2026).
-* 05/2026: Awarded **Graduate Student Organization Travel Grant** to attend IPDPS 2026.
-* 03/2026: Invited as **Reviewer** of **NeurIPS 2026**.
-* 03/2026: Invited as **Reviewer** of **IEEE Transactions on Neural Networks and Learning Systems**.
-* 02/2026: Invited as **Program Committee** member of **IJCAI 2026**.
-* 12/2025: Our paper gets accepted to **IEEE IPDPS 2026**.
-* 12/2025: Successfully passed **PhD Prospectus Exam**.
-* 09/2025: Invited as **Reviewer** of **CVPR 2026**.
-* 08/2025: Invited as **Reviewer** of **AISTATS 2026**.
-* 05/2025: Awarded **MS** in **Computer Science** from the University of Louisiana at Lafayette.
-* 04/2025: Officially recognized as a **PhD Candidate**.
-* 02/2025: Awarded the **Dissertation Completion Fellowship** from ULL for the 2025-2026 academic year.
-* 02/2025: Invited as **Reviewer** of **ICCV 2025 and NeurIPS 2025**.
-* 12/2024: Our paper gets accepted to **IPDPS 2025**.
-* 12/2024: Invited as **Reviewer** of **ICML 2025**.
-* 11/2024: Invited as **Reviewer** of **CVPR 2025**.
-* 10/2024: Presented our research group demo on **Federated Learning** at **Science Day 2024**.
-* 08/2024: Received **ULL SGA International Friendship Non-Endowed Scholarship**.
-* 06/2024: Our paper gets accepted to **ICPP 2024**.
-  
-Contact
-======
-* Email: mdsirajulislam@floridapoly.edu
-* Office: BARC-1102
-* Location: Florida Polytechnic University
+<h2>What's New!</h2>
+
+<ul class="news-list">
+  <li><strong>11/2026:</strong> Invited as a <b>Program Committee Member</b> of <b>IJCAI 2027</b>.</li>
+  <li><strong>07/2026:</strong> Joined <b>Florida Polytechnic University</b> as an <b>Assistant Professor</b>.</li>
+  <li><strong>07/2026:</strong> Successfully defended my <b>Ph.D. dissertation</b> 🎓.</li>
+  <li><strong>06/2026:</strong> Selected to participate in the <b>NSF-funded CyberStar Workshop</b>.</li>
+  <li><strong>05/2026:</strong> Awarded a <b>Graduate Student Organization Travel Grant</b> to attend <b>IEEE IPDPS 2026</b>.</li>
+  <li><strong>03/2026:</strong> Invited as a <b>Reviewer</b> for <b>NeurIPS 2026</b>.</li>
+  <li><strong>03/2026:</strong> Invited as a <b>Reviewer</b> for <b>IEEE Transactions on Neural Networks and Learning Systems</b>.</li>
+  <li><strong>02/2026:</strong> Invited as a <b>Program Committee Member</b> of <b>IJCAI 2026</b>.</li>
+  <li><strong>12/2025:</strong> Our paper was accepted to <b>IEEE IPDPS 2026</b>.</li>
+  <li><strong>12/2025:</strong> Successfully passed my <b>Ph.D. Prospectus Exam</b>.</li>
+  <li><strong>09/2025:</strong> Invited as a <b>Reviewer</b> for <b>CVPR 2026</b>.</li>
+  <li><strong>08/2025:</strong> Invited as a <b>Reviewer</b> for <b>AISTATS 2026</b>.</li>
+  <li><strong>05/2025:</strong> Awarded an <b>M.S. in Computer Science</b> from the <b>University of Louisiana at Lafayette</b>.</li>
+  <li><strong>04/2025:</strong> Officially recognized as a <b>Ph.D. Candidate</b>.</li>
+  <li><strong>02/2025:</strong> Awarded the <b>Dissertation Completion Fellowship</b> from ULL for the 2025–2026 academic year.</li>
+  <li><strong>02/2025:</strong> Invited as a <b>Reviewer</b> for <b>ICCV 2025</b> and <b>NeurIPS 2025</b>.</li>
+  <li><strong>12/2024:</strong> Our paper was accepted to <b>IEEE IPDPS 2025</b>.</li>
+  <li><strong>12/2024:</strong> Invited as a <b>Reviewer</b> for <b>ICML 2025</b>.</li>
+  <li><strong>11/2024:</strong> Invited as a <b>Reviewer</b> for <b>CVPR 2025</b>.</li>
+  <li><strong>10/2024:</strong> Presented our research group demo on <b>Federated Learning</b> at <b>Science Day 2024</b>.</li>
+  <li><strong>08/2024:</strong> Received the <b>ULL SGA International Friendship Non-Endowed Scholarship</b>.</li>
+  <li><strong>06/2024:</strong> Our paper was accepted to <b>ICPP 2024</b>.</li>
+</ul>
+
+<style>
+.news-list {
+  line-height: 1.7;
+  padding-left: 22px;
+}
+
+.news-list li {
+  margin-bottom: 7px;
+}
+
+.news-list li::marker {
+  color: #2563eb;
+}
+</style>
+
+<h2>Contact</h2>
+
+<div style="
+  background-color: #f0f4ff;
+  border-left: 4px solid #2563eb;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin: 15px 0 25px 0;
+">
+  <p style="margin: 5px 0;">
+    <strong>📧 Email:</strong>
+    <a href="mailto:mdsirajulislam@floridapoly.edu">
+      mdsirajulislam@floridapoly.edu
+    </a>
+  </p>
+
+  <p style="margin: 5px 0;">
+    <strong>🏢 Office:</strong> BARC-1102
+  </p>
+
+  <p style="margin: 5px 0;">
+    <strong>📍 Location:</strong> Florida Polytechnic University
+  </p>
+</div>
+
 
