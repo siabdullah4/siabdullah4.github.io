@@ -12,7 +12,6 @@ redirect_from:
 
 <div style="
   background-color: #fffaf0;
-  border-left: 4px solid #d97706;
   border-radius: 8px;
   padding: 20px 24px;
   margin: 20px 0;
