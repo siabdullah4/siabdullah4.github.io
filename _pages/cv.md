@@ -9,8 +9,6 @@ redirect_from:
 
 {% include base_path %}
 
-<h1>Teaching</h1>
-
 <div style="
   background-color: #f0f4ff;
   border-left: 4px solid #2563eb;
