@@ -12,6 +12,25 @@ I am an Assistant Professor of Computer Science at Florida Polytechnic Universit
 
 My primary research interest lies in Federated Learning, AI/ML Security and Privacy, Edge Computing, and Generative AI. I am particularly interested in developing communication-efficient federated learning algorithms to solve heterogeneous problems in real-world applications.
 
+<div style="
+  background-color: #f0f4ff;
+  border: 1px solid #c7d2fe;
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin: 25px 0;
+">
+  <h3 style="margin-top: 0;">
+    📢 Prospective Students
+  </h3>
+
+  <p style="margin-bottom: 0;">
+    I am always interested in working with motivated students who are 
+    passionate about <strong>AI, machine learning, federated learning, 
+    and related research areas</strong>. If you are interested in joining 
+    my research group, please email me with your <strong>CV/resume, 
+    research interests, and a brief description of your background</strong>.
+  </p>
+</div>
 
 What's New!
 ======
