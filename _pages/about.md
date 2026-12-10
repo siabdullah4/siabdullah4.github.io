@@ -105,7 +105,7 @@ My primary research interest lies in Federated Learning, AI/ML Security and Priv
 }
 
 .news-list li::marker {
-  color: #2563eb;
+  color: #000000;
 }
 
 .news-more {
@@ -136,7 +136,6 @@ My primary research interest lies in Federated Learning, AI/ML Security and Priv
 
 <div style="
   background-color: #f0f4ff;
-  border-left: 4px solid #2563eb;
   border-radius: 8px;
   padding: 16px 20px;
   margin: 15px 0 25px 0;
