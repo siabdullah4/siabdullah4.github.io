@@ -54,16 +54,16 @@ redirect_from:
   <li><strong>2022–2025</strong> — 
   <strong>Certificate of Appreciation</strong> for volunteering at 
   Science Day, University of Louisiana at Lafayette</li>
-
+  
+  <li><strong>2023</strong> — 
+  <strong>Bangladesh Sweden Trust Fund Travel Grant</strong></li>
+  
   <li><strong>2013–2017</strong> — 
   <strong>Technical Merit-Based Scholarship</strong>, 
   Rajshahi University of Engineering & Technology (RUET)</li>
 
   <li><strong>2013–2017</strong> — 
   <strong>Ibn Sina Trust Scholarship</strong> for undergraduate study</li>
-
-  <li><strong>Year</strong> — 
-  <strong>Bangladesh Sweden Trust Fund Travel Grant</strong></li>
 
 </ul>
 
