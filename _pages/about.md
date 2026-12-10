@@ -41,15 +41,15 @@ My primary research interest lies in Federated Learning, AI/ML Security and Priv
   <li><strong>07/2026:</strong> Successfully defended my <b>Ph.D. dissertation</b> 🎓.</li>
   <li><strong>06/2026:</strong> Selected to participate in the <b>NSF-funded CyberStar Workshop</b>.</li>
   <li><strong>05/2026:</strong> Awarded a <b>Graduate Student Organization Travel Grant</b> to attend <b>IEEE IPDPS 2026</b>.</li>
+  <li><strong>03/2026:</strong> Invited as a <b>Reviewer</b> for <b>NeurIPS 2026</b>.</li>
+  <li><strong>03/2026:</strong> Invited as a <b>Reviewer</b> for <b>IEEE Transactions on Neural Networks and Learning Systems</b>.</li>
+  <li><strong>02/2026:</strong> Invited as a <b>Program Committee Member</b> of <b>IJCAI 2026</b>.</li>
 </ul>
 
 <details class="news-more">
   <summary>See more</summary>
 
   <ul class="news-list">
-    <li><strong>03/2026:</strong> Invited as a <b>Reviewer</b> for <b>NeurIPS 2026</b>.</li>
-    <li><strong>03/2026:</strong> Invited as a <b>Reviewer</b> for <b>IEEE Transactions on Neural Networks and Learning Systems</b>.</li>
-    <li><strong>02/2026:</strong> Invited as a <b>Program Committee Member</b> of <b>IJCAI 2026</b>.</li>
     <li><strong>12/2025:</strong> Our paper was accepted to <b>IEEE IPDPS 2026</b>.</li>
     <li><strong>12/2025:</strong> Successfully passed my <b>Ph.D. Prospectus Exam</b>.</li>
     <li><strong>09/2025:</strong> Invited as a <b>Reviewer</b> for <b>CVPR 2026</b>.</li>
