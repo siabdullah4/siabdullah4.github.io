@@ -22,7 +22,7 @@ redirect_from:
     border-radius: 8px;
     padding: 18px 22px;
   ">
-    <h2 style="margin-top: 0;">🎓 Conference Reviewer</h2>
+    <h2 style="margin-top: 0;">Conference Reviewer</h2>
 
     <ul style="line-height: 1.7; margin-bottom: 0;">
       <li><strong>NeurIPS:</strong> Reviewer, 2024–2026</li>
