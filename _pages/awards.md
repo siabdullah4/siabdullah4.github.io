@@ -11,7 +11,7 @@ redirect_from:
 <h1>🏆 Honors and Awards</h1>
 
 <div style="
-  background-color: #fffaf0;
+  background-color: #f0f4ff;
   border-radius: 8px;
   padding: 20px 24px;
   margin: 20px 0;
