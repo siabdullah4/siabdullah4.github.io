@@ -182,8 +182,9 @@ redirect_from:
     <a href="https://drive.google.com/file/d/19LQj8I4MjtUqHp4iG9cpQcvOG1WqIP0T/view?usp=sharing">▣ Poster</a>
   </div>
 </div>
+
 <div class="pub-card">
-  <div class="pub-badge submission-badge">Under Submission</div>
+  <div class="pub-badge">Under Submission</div>
 
   <div class="pub-title">
     📄 Efficient Semi-Asynchronous Federated Learning through Adaptive Aggregation and Model Queuing
@@ -197,7 +198,7 @@ redirect_from:
 
 
 <div class="pub-card">
-  <div class="pub-badge submission-badge">Under Submission</div>
+  <div class="pub-badge">Under Submission</div>
 
   <div class="pub-title">
     📄 CaCPT: Cascaded Feature Learning with a Cross-Plane Transformer for Multi-Task Knee MRI Diagnosis
@@ -210,7 +211,7 @@ redirect_from:
 
 
 <div class="pub-card">
-  <div class="pub-badge submission-badge">Under Submission</div>
+  <div class="pub-badge">Under Submission</div>
 
   <div class="pub-title">
     📄 CEFL-Knee: Communication-Efficient Federated Learning for Knee MRI Diagnosis Across Heterogeneous Institutions
