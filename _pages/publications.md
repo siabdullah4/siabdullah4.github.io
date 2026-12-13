@@ -25,17 +25,24 @@ redirect_from:
   font-weight: 700;
   color: #111827;
   margin-bottom: 10px;
-  padding-right: 110px;
+  padding-right: 150px;
+  line-height: 1.45;
+}
+
+.pub-card.submission .pub-title {
+  padding-right: 220px;
 }
 
 .pub-authors {
   color: #4b5563;
   margin-bottom: 10px;
+  line-height: 1.5;
 }
 
 .pub-venue {
   color: #6b7280;
   margin-bottom: 10px;
+  line-height: 1.5;
 }
 
 .pub-badge {
@@ -50,6 +57,10 @@ redirect_from:
   white-space: nowrap;
 }
 
+.submission-badge {
+  background: #6b7280;
+}
+
 .pub-links a {
   margin-right: 15px;
   text-decoration: none;
@@ -57,7 +68,8 @@ redirect_from:
 }
 
 @media (max-width: 700px) {
-  .pub-title {
+  .pub-title,
+  .pub-card.submission .pub-title {
     padding-right: 0;
   }
 
@@ -69,6 +81,7 @@ redirect_from:
 }
 </style>
 
+
 <div class="pub-card">
   <div class="pub-badge">IPDPS 2026</div>
 
@@ -77,7 +90,7 @@ redirect_from:
   </div>
 
   <div class="pub-authors">
-    <strong>Md Sirajul Islam</strong>, Isabelle G. Chapman, N I Md Ashafuddula, 
+    <strong>Md Sirajul Islam</strong>, Isabelle G. Chapman, N I Md Ashafuddula,
     Xu Yuan, Li Chen, Nian-Feng Tzeng, Klara Nahrstedt
   </div>
 
@@ -100,7 +113,7 @@ redirect_from:
   </div>
 
   <div class="pub-authors">
-    <strong>Md Sirajul Islam</strong>, Sanjeev Panta, Fei Xu, Xu Yuan, 
+    <strong>Md Sirajul Islam</strong>, Sanjeev Panta, Fei Xu, Xu Yuan,
     Li Chen, Nian-Feng Tzeng
   </div>
 
@@ -123,7 +136,7 @@ redirect_from:
   </div>
 
   <div class="pub-authors">
-    <strong>Md Sirajul Islam</strong>, Simin Javaherian, Fei Xu, Xu Yuan, 
+    <strong>Md Sirajul Islam</strong>, Simin Javaherian, Fei Xu, Xu Yuan,
     Li Chen, Nian-Feng Tzeng
   </div>
 
@@ -146,7 +159,7 @@ redirect_from:
   </div>
 
   <div class="pub-authors">
-    Simin Javaherian, Sanjeev Panta, Shelby Williams, 
+    Simin Javaherian, Sanjeev Panta, Shelby Williams,
     <strong>Md Sirajul Islam</strong>, Li Chen
   </div>
 
@@ -169,7 +182,7 @@ redirect_from:
   </div>
 
   <div class="pub-authors">
-    <strong>Md Sirajul Islam</strong>, Simin Javaherian, Fei Xu, Xu Yuan, 
+    <strong>Md Sirajul Islam</strong>, Simin Javaherian, Fei Xu, Xu Yuan,
     Li Chen, Nian-Feng Tzeng
   </div>
 
@@ -183,8 +196,9 @@ redirect_from:
   </div>
 </div>
 
-<div class="pub-card">
-  <div class="pub-badge">Under Submission</div>
+
+<div class="pub-card submission">
+  <div class="pub-badge submission-badge">Under Submission</div>
 
   <div class="pub-title">
     📄 Efficient Semi-Asynchronous Federated Learning through Adaptive Aggregation and Model Queuing
@@ -197,8 +211,8 @@ redirect_from:
 </div>
 
 
-<div class="pub-card">
-  <div class="pub-badge">Under Submission</div>
+<div class="pub-card submission">
+  <div class="pub-badge submission-badge">Under Submission</div>
 
   <div class="pub-title">
     📄 CaCPT: Cascaded Feature Learning with a Cross-Plane Transformer for Multi-Task Knee MRI Diagnosis
@@ -210,8 +224,8 @@ redirect_from:
 </div>
 
 
-<div class="pub-card">
-  <div class="pub-badge">Under Submission</div>
+<div class="pub-card submission">
+  <div class="pub-badge submission-badge">Under Submission</div>
 
   <div class="pub-title">
     📄 CEFL-Knee: Communication-Efficient Federated Learning for Knee MRI Diagnosis Across Heterogeneous Institutions
