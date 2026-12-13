@@ -69,8 +69,6 @@ redirect_from:
 }
 </style>
 
-<h2>Publications</h2>
-
 <div class="pub-card">
   <div class="pub-badge">IPDPS 2026</div>
 
