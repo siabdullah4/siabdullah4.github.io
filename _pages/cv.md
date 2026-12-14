@@ -79,7 +79,6 @@ redirect_from:
 }
 </style>
 
-<h2>Teaching</h2>
 
 <div class="teaching-card">
 
