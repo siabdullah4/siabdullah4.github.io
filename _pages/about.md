@@ -24,7 +24,7 @@ My primary research interest lies in Federated Learning, AI/ML Security and Priv
   </h3>
 
   <p style="margin-bottom: 0;">
-I am always interested in working with motivated students who are passionate about AI, machine learning, federated learning, and related areas. If interested, please email me your CV and a brief description of your background.
+I am always interested in working with students who are passionate about AI, machine learning, federated learning, and related areas. If interested, please email me your CV and a brief description of your background.
   </p>
 </div>
 
